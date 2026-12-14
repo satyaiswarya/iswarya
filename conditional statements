@@ -1,0 +1,23 @@
+#if statement
+a = 10
+if a > 5:
+    print("a is greater than 5") #a is greater than 5
+
+#if else
+a = 10
+if a > 5:
+    print("a is greater than 5")
+else:
+    print("a is less than 5")
+
+#if elif-else statement
+marks = 75
+if marks >= 90:
+    print("Grade A")
+elif marks >= 70:
+    print("Grade B")
+elif marks >= 50:
+    print("Grade C")
+else:
+    print("Fail")
+#grade B
