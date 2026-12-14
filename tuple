@@ -1,0 +1,14 @@
+#creating tuple
+
+t = (10, 20, 30, 40)
+print(t) #(10,20,30,40)
+
+#accessing tuple
+
+print(t[0]) #10
+print(t[2]) #20
+
+#slicing
+
+t = (10, 20, 30, 40, 50)
+print(t[1:4]) #20,30,40
