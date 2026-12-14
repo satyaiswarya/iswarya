@@ -1,0 +1,17 @@
+#creating set
+s = {10, 20, 30, 40}
+print(s) {10,20,30,40}
+
+#adding element
+s = {10, 20, 30}
+s.add(40)
+print(s) #{10,20,30,40}
+
+#updating element
+s.update([30, 40, 50])
+print(s) {30, 40, 50}
+
+#removing an element
+s = {10, 20, 30, 40}
+s.remove(20)
+print(s) {10,30,40}
