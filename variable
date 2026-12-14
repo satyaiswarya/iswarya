@@ -1,0 +1,6 @@
+name="ishu"
+age=18
+print(name)
+print(type(name))
+print(age)
+print(type(age))
